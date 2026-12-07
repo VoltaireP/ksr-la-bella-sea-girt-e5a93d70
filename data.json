@@ -1,45 +1,52 @@
 {
   "actions": [
-    "Put new images on the three Sculptra image ads on Nov 13.",
-    "Meta reviewed the three Sculptra ads again on Nov 13 and approved all three, including the one it had not approved before."
+    "Turned on the Sculptra $150 off campaign and restarted its image ad set.",
+    "Turned off the $9.50 Tox with free consultation campaign.",
+    "Built a new Sculptra video ad set for Sea Girt (ages 25 to 60, 15 miles around the spa). Its ad needed an update and the ad set was removed the same day.",
+    "Turned off older ad sets (Sculptra 2, Sculptra retargeting and the October 13 broad ad set) and set two older ad sets to end on November 30."
   ],
-  "alarms": [],
+  "alarms": [
+    {
+      "level": "warn",
+      "text": "Cost per lead is 56.84 versus a prior median of 37.43."
+    }
+  ],
   "campaigns": [
     {
-      "campaign_name": "KS/MM- DCT- Wellness Event- La Bella Sea Girt- Lead- CBO",
-      "cost_per_lpv": 55.54,
-      "cost_per_result": 30.85,
-      "cpc": 3.56,
-      "cpm": 60.25,
-      "impressions": 4609,
-      "landing_page_views": 5,
-      "link_clicks": 78,
+      "campaign_name": "KS/MM- DCT- LEAD-La Bella Sea Girt-$.9.50 + Free Consultation/ Facial Analysis- CBO",
+      "cost_per_lpv": null,
+      "cost_per_result": 53.27,
+      "cpc": 6.27,
+      "cpm": 59.32,
+      "impressions": 1796,
+      "landing_page_views": 0,
+      "link_clicks": 17,
       "messages": 0,
-      "pixel_leads": 9,
+      "pixel_leads": 2,
       "platform": "Meta",
-      "reach": 2627,
+      "reach": 1115,
       "result_type": "Website leads",
-      "results": 9.0,
-      "spend": 277.69,
+      "results": 2.0,
+      "spend": 106.53,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     },
     {
-      "campaign_name": "KS/MM- DCT- LEAD-La Bella Sea Girt-$.9.50 + Free Consultation/ Facial Analysis- CBO",
+      "campaign_name": "KS/MM- COLD- DCT- Sculptra-$150 OFF- Lead- CBO",
       "cost_per_lpv": null,
-      "cost_per_result": 0.21,
-      "cpc": 3.11,
-      "cpm": 45.58,
-      "impressions": 477,
+      "cost_per_result": 63.99,
+      "cpc": 5.33,
+      "cpm": 73.22,
+      "impressions": 874,
       "landing_page_views": 0,
-      "link_clicks": 7,
+      "link_clicks": 12,
       "messages": 0,
-      "pixel_leads": 0,
+      "pixel_leads": 1,
       "platform": "Meta",
-      "reach": 363,
-      "result_type": "Video plays",
-      "results": 105.0,
-      "spend": 21.74,
+      "reach": 530,
+      "result_type": "Website leads",
+      "results": 1.0,
+      "spend": 63.99,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     }
@@ -48,83 +55,83 @@
   "currency": "USD",
   "daily": [],
   "display_name": "La Bella MD Sea Girt",
-  "generated_at": "2026-11-19T05:15:25.135640-08:00",
+  "generated_at": "2026-12-03T05:15:40.320710-08:00",
   "headline": [
     {
       "format": "money",
       "key": "spend",
       "label": "Ad spend",
-      "prior": 221.35,
+      "prior": 188.51,
       "trend": [
-        144.6,
-        136.02,
         137.03,
         146.59,
         134.73,
         167.46,
         221.35,
-        299.43
+        299.43,
+        188.51,
+        170.52
       ],
-      "value": 299.43
+      "value": 170.52
     },
     {
       "format": "int",
       "key": "pixel_leads",
       "label": "Leads (Meta)",
-      "prior": 6,
+      "prior": 5,
       "trend": [
-        5,
-        5,
         5,
         7,
         4,
         11,
         6,
-        9
+        9,
+        5,
+        3
       ],
-      "value": 9
+      "value": 3
     },
     {
       "format": "int",
       "key": "crm_leads",
       "label": "Leads in CRM",
-      "prior": 5,
+      "prior": 4,
       "trend": [
-        4,
-        3,
         4,
         6,
         2,
         9,
         5,
-        8
+        8,
+        4,
+        3
       ],
-      "value": 8
+      "value": 3
     },
     {
       "format": "money",
       "key": "cpl",
       "label": "Cost per CRM lead",
-      "prior": 44.27,
+      "prior": 47.13,
       "trend": [
-        36.15,
-        45.34,
         34.26,
         24.43,
         67.36,
         18.61,
         44.27,
-        37.43
+        37.43,
+        47.13,
+        56.84
       ],
-      "value": 37.43
+      "value": 56.84
     }
   ],
   "insight": null,
   "insights": {
-    "creative": "The event ad that opens 'Hormone pellet specialists do not usually sit in a treatment room for five hours answering questions' brought all 9 Meta leads at $29.87 each. It sells one afternoon of real answers, with same-day bloodwork, a gift card raffle and a free consult for early bookings. The tox ads at $9.50 per unit brought none. Worth testing the same expert-access opening on the next offer, since that opening carried the account this week.",
-    "doing": "8 leads reached the CRM this week at $37.43 each, up from 5 at $44.27 the week before, on $299.43 of spend. Meta counted 9.",
-    "look_into": "Nearly all of the spend went to the Nov 17 event ad, which brought all 9 Meta leads. The tox offer ads spent $21.74 with no leads, and the three Sculptra ads were approved again on Nov 13 but show no spend in this report.",
-    "next": "With the event now past, we recommend checking how many event leads booked and came in, and choosing which offer takes over the event budget for the coming week."
+    "creative": "The top ad is a video for Tox at $9.50 per unit with a free consultation and free skin analysis. It opens with 'Smoother Skin Starts with One Appointment' and says only 15 spots are open (2 Meta leads). The Sculptra image ad opens with 'Sculptra has arrived at La Bella MD', explains it is not filler and offers $150 off (1 Meta lead). Worth testing a shorter Sculptra ad that leads with the $150 off and a limited number of spots, since that framing is in the ad that brought the most leads.",
+    "doing": "3 people came in as new leads in the CRM this week, down from 4 the week before, at $56.84 per lead compared with $47.13. With this few leads it is too early to call a trend.",
+    "look_into": "Cost per lead of $56.84 is above the recent typical level of $37.43. Of the 3 Meta leads, 2 came from the $9.50 Tox offer and 1 from the Sculptra $150 off offer.",
+    "next": "We recommend giving the Sculptra $150 off offer a full week before judging it, then comparing its cost per lead with this week's $9.50 Tox results."
   },
   "labels": {
     "cpl": "Cost per CRM lead",
@@ -136,26 +143,26 @@
     "appointments_showed": 0,
     "cost_per_booking": null,
     "cost_per_message": null,
-    "cpl": 37.43,
-    "crm_leads": 8,
-    "crm_leads_raw": 8,
-    "ctr": 0.016713,
+    "cpl": 56.84,
+    "crm_leads": 3,
+    "crm_leads_raw": 3,
+    "ctr": 0.010861,
     "google_conversions": 0,
     "google_spend": 0,
-    "impressions": 5086,
-    "landing_page_views": 5,
-    "link_clicks": 85,
+    "impressions": 2670,
+    "landing_page_views": 0,
+    "link_clicks": 29,
     "messages": 0,
     "meta_cpl": null,
     "meta_crm_leads": null,
-    "meta_spend": 299.43,
+    "meta_spend": 170.52,
     "odoo_leads": 0,
     "odoo_order_value": 0,
     "odoo_orders": 0,
     "odoo_won": 0,
-    "pixel_leads": 9,
-    "reach": 2990,
-    "spend": 299.43,
+    "pixel_leads": 3,
+    "reach": 1645,
+    "spend": 170.52,
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
@@ -164,26 +171,26 @@
     "appointments_showed": 0,
     "cost_per_booking": null,
     "cost_per_message": null,
-    "cpl": 44.27,
-    "crm_leads": 5,
-    "crm_leads_raw": 5,
-    "ctr": 0.01377,
+    "cpl": 47.13,
+    "crm_leads": 4,
+    "crm_leads_raw": 4,
+    "ctr": 0.009877,
     "google_conversions": 0,
     "google_spend": 0,
-    "impressions": 5011,
-    "landing_page_views": 3,
-    "link_clicks": 69,
+    "impressions": 3645,
+    "landing_page_views": 4,
+    "link_clicks": 36,
     "messages": 0,
     "meta_cpl": null,
     "meta_crm_leads": null,
-    "meta_spend": 221.35,
+    "meta_spend": 188.51,
     "odoo_leads": 0,
     "odoo_order_value": 0,
     "odoo_orders": 0,
     "odoo_won": 0,
-    "pixel_leads": 6,
-    "reach": 2616,
-    "spend": 221.35,
+    "pixel_leads": 5,
+    "reach": 1860,
+    "spend": 188.51,
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
@@ -192,64 +199,40 @@
   "segments": [],
   "top_ads": [
     {
-      "ad_name": "DCT- 4- KS Copy 2-Learn More",
-      "campaign_name": "KS/MM- DCT- Wellness Event- La Bella Sea Girt- Lead- CBO",
-      "cost_per_result": 29.87,
-      "crm_leads": null,
-      "hook": "Event ad. Opens 'Hormone pellet specialists do not usually sit in a treatment room for five hours', same-day bloodwork, raffle, free consult.",
-      "link_clicks": 78,
-      "messages": 0,
-      "pixel_leads": 9,
-      "preview_url": "https://fb.me/1YdlkpNKXTT5cxD",
-      "spend": 268.8
-    },
-    {
-      "ad_name": "DCT- RTG- Tox Ads- Book",
-      "campaign_name": "KS/MM- DCT- LEAD-La Bella Sea Girt-$.9.50 + Free Consultation/ Facial Analysis- CBO",
-      "cost_per_result": null,
-      "crm_leads": null,
-      "hook": "Returning-visitor ad. Opens 'Smoother skin starts with one appointment', tox at $9.50 per unit, free consult and skin analysis, 15 spots.",
-      "link_clicks": 4,
-      "messages": 0,
-      "pixel_leads": 0,
-      "preview_url": "https://fb.me/1XRZ0ukUkmPKwOF",
-      "spend": 9.92
-    },
-    {
       "ad_name": "Flexible Ad 1-La Bella Sea Girt Vids- Book",
       "campaign_name": "KS/MM- DCT- LEAD-La Bella Sea Girt-$.9.50 + Free Consultation/ Facial Analysis- CBO",
-      "cost_per_result": null,
+      "cost_per_result": 43.06,
       "crm_leads": null,
-      "hook": "Video ad. Opens 'Smoother skin starts with one appointment', tox at $9.50 per unit, free consult and skin analysis, 15 spots.",
-      "link_clicks": 3,
+      "hook": "Video. Opens 'Smoother Skin Starts with One Appointment', Tox at $9.50 per unit (20-unit minimum), free consultation and skin analysis, 15 spots.",
+      "link_clicks": 15,
       "messages": 0,
-      "pixel_leads": 0,
-      "preview_url": "https://fb.me/1Vb4gKmF31ASc6n",
-      "spend": 9.48
+      "pixel_leads": 2,
+      "preview_url": "https://fb.me/2ebpSdumR2k4bA5",
+      "spend": 86.13
     },
     {
-      "ad_name": "DCT-Iteration-AR Copy + Special Gift- Book Now",
-      "campaign_name": "KS/MM- DCT- Wellness Event- La Bella Sea Girt- Lead- CBO",
-      "cost_per_result": null,
+      "ad_name": "DCT 1- IMG- Sculptra- Book Now",
+      "campaign_name": "KS/MM- COLD- DCT- Sculptra-$150 OFF- Lead- CBO",
+      "cost_per_result": 63.99,
       "crm_leads": null,
-      "hook": "Event ad. Opens 'Your wellness questions deserve real answers', surprise gift for the first people to book a free consult, same-day blood work.",
-      "link_clicks": 0,
+      "hook": "Image. Opens 'Sculptra has arrived at La Bella MD', explains it is not filler, $150 off, holiday offer ends December 31.",
+      "link_clicks": 12,
       "messages": 0,
-      "pixel_leads": 0,
-      "preview_url": "https://fb.me/1UewdTDWxHJnrKC",
-      "spend": 8.29
+      "pixel_leads": 1,
+      "preview_url": "https://fb.me/2I8foaz6Lex9oyN",
+      "spend": 63.99
     },
     {
       "ad_name": "Flexible Ad 1- IMG-Models- Book",
       "campaign_name": "KS/MM- DCT- LEAD-La Bella Sea Girt-$.9.50 + Free Consultation/ Facial Analysis- CBO",
       "cost_per_result": null,
       "crm_leads": null,
-      "hook": "Image ad. Opens 'Smoother skin starts with one appointment', tox at $9.50 per unit, free consult and skin analysis, 15 spots.",
-      "link_clicks": 0,
+      "hook": "Image. Same $9.50 per unit Tox offer with a free consultation and skin analysis, 15 spots available.",
+      "link_clicks": 2,
       "messages": 0,
       "pixel_leads": 0,
-      "preview_url": "https://fb.me/1W0NoZkOz082SWC",
-      "spend": 2.34
+      "preview_url": "https://fb.me/28US4v5C9fdVt3G",
+      "spend": 20.4
     }
   ],
   "unavailable": [
@@ -270,7 +253,7 @@
         "ok": true
       },
       {
-        "detail": "meta 299.43, google 0.00, tiktok 0.00, total 299.43",
+        "detail": "meta 170.52, google 0.00, tiktok 0.00, total 170.52",
         "name": "spend",
         "ok": true
       },
@@ -280,12 +263,12 @@
         "ok": true
       },
       {
-        "detail": "raw 8, counted 8",
+        "detail": "raw 3, counted 3",
         "name": "crm_leads",
         "ok": true
       },
       {
-        "detail": "expected 37.43, got 37.43",
+        "detail": "expected 56.84, got 56.84",
         "name": "cpl",
         "ok": true
       },
@@ -315,7 +298,7 @@
         "ok": true
       },
       {
-        "detail": "raw rows by date: 2026-11-12=4, 2026-11-14=4, 2026-11-15=1, 2026-11-17=1; report has no daily audit rows",
+        "detail": "raw rows by date: 2026-11-26=2, 2026-11-29=1, 2026-11-30=1, 2026-12-01=1; report has no daily audit rows",
         "name": "raw_rows_covered",
         "ok": true
       },
@@ -330,7 +313,7 @@
         "ok": true
       },
       {
-        "detail": "meta pixel leads 9.00, CRM leads 8",
+        "detail": "meta pixel leads 3.00, CRM leads 3",
         "name": "tracking_drift",
         "ok": true
       }
@@ -338,8 +321,8 @@
     "status": "pass"
   },
   "window": {
-    "end": "2026-11-18",
-    "label": "Nov 12 to Nov 18",
-    "start": "2026-11-12"
+    "end": "2026-12-02",
+    "label": "Nov 26 to Dec 2",
+    "start": "2026-11-26"
   }
 }
