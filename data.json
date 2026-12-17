@@ -1,35 +1,26 @@
 {
   "actions": [
-    "Ran the scheduled campaign review and kept the current setup.",
-    "Launched new Sculptra video ads and paused the ones that were not performing.",
-    "Dec 5: launched the Sculptra video ad VID 1 in a new ad set, replacing a video ad set that was removed after a video error.",
-    "Dec 8: two more Sculptra video ads (VID 2 and VID 3) passed Meta review and went live.",
-    "Dec 5: turned off the Dec 1 Sculptra image ad set and turned on the Dec 4 one; its image ad (DCT 2) was re-saved with the same image and approved again.",
-    "Dec 4: removed a new Sculptra ad set built the day before, after its ad was flagged as needing an update."
+    "Dec 10: launched a new holiday Sculptra ad set for Sea Girt (15 miles around the clinic, ages 25 to 60) with a new holiday image ad (DCT5- IMG- Sculptra- Xmas ads-Book Now).",
+    "Dec 10 and 11: added new images to the ad library."
   ],
-  "alarms": [
-    {
-      "level": "warn",
-      "text": "Cost per lead is 52.61 versus a prior median of 33.68."
-    }
-  ],
+  "alarms": [],
   "campaigns": [
     {
       "campaign_name": "KS/MM- COLD- DCT- Sculptra-$150 OFF- Lead- CBO",
       "cost_per_lpv": null,
-      "cost_per_result": 52.61,
-      "cpc": 3.95,
-      "cpm": 55.81,
-      "impressions": 2828,
+      "cost_per_result": 25.83,
+      "cpc": 3.6,
+      "cpm": 64.08,
+      "impressions": 2419,
       "landing_page_views": 0,
-      "link_clicks": 40,
-      "messages": 3,
-      "pixel_leads": 3,
+      "link_clicks": 43,
+      "messages": 0,
+      "pixel_leads": 6,
       "platform": "Meta",
-      "reach": 1303,
+      "reach": 1220,
       "result_type": "Website leads",
-      "results": 3.0,
-      "spend": 157.82,
+      "results": 6.0,
+      "spend": 155.0,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     }
@@ -38,24 +29,24 @@
   "currency": "USD",
   "daily": [],
   "display_name": "La Bella MD Sea Girt",
-  "generated_at": "2026-12-12T00:58:36.311971-08:00",
+  "generated_at": "2026-12-17T05:15:54.242379-08:00",
   "headline": [
     {
       "format": "money",
       "key": "spend",
       "label": "Ad spend",
-      "prior": 170.52,
+      "prior": 157.82,
       "trend": [
-        146.59,
         134.73,
         167.46,
         221.35,
         299.43,
         188.51,
         170.52,
-        157.82
+        157.82,
+        155.0
       ],
-      "value": 157.82
+      "value": 155.0
     },
     {
       "format": "int",
@@ -63,16 +54,16 @@
       "label": "Leads (Meta)",
       "prior": 3,
       "trend": [
-        7,
         4,
         11,
         6,
         9,
         5,
         3,
-        3
+        3,
+        6
       ],
-      "value": 3
+      "value": 6
     },
     {
       "format": "int",
@@ -80,41 +71,41 @@
       "label": "Leads in CRM",
       "prior": 3,
       "trend": [
-        7,
         4,
         11,
         6,
         9,
         5,
         3,
-        3
+        3,
+        6
       ],
-      "value": 3
+      "value": 6
     },
     {
       "format": "money",
       "key": "cpl",
       "label": "Cost per CRM lead",
-      "prior": 56.84,
+      "prior": 52.61,
       "trend": [
-        20.94,
         33.68,
         15.22,
         36.89,
         33.27,
         37.7,
         56.84,
-        52.61
+        52.61,
+        25.83
       ],
-      "value": 52.61
+      "value": 25.83
     }
   ],
   "insight": null,
   "insights": {
-    "creative": "The Sculptra video ad (VID 1) brought all 3 Meta leads at $28.73 each. It opens 'Sculptra has arrived at La Bella MD! Book now and enjoy $150 off', then explains Sculptra is not filler but helps the body rebuild collagen, with the holiday offer ending December 31. The two image ads with the same copy spent $43.72 and $14.79 with no leads. Worth testing a short video that opens on the $150 off and the December 31 deadline, since video is the format bringing leads.",
-    "doing": "3 Sculptra leads reached the CRM this week at $52.61 each, on $157.82 of spend. The week before also brought 3, at $56.84 each. With this few leads it is too early to judge a trend.",
-    "look_into": "The cost per lead of $52.61 is still above the recent typical level of $33.68. These 3 leads were added to the CRM by hand on Dec 7 because the Facebook connection was down. It is working again, and the next lead came in on its own on Dec 10.",
-    "next": "We recommend keeping the Sculptra video ad live and giving it more time before any budget change."
+    "creative": "The leading Sculptra video brought all 6 leads at $18.29 each. Its headline is 'Sculptra Is Not a Filler. Here's What It Actually Does.' and the copy opens with $150 off, then explains it rebuilds your own collagen over weeks. Two other videos with the same copy have no leads yet, so the video itself likely matters. Worth testing the holiday $150 off opening on the leading video, since that video is the one that works.",
+    "doing": "6 people reached the CRM this week at $25.83 each, on $155.00 of spend, against 3 at $52.61 the week before. With so few leads it is too early to call this a trend.",
+    "look_into": "All 6 leads came from one Sculptra video, which took $109.75 of the spend. The new holiday Sculptra image and the other Sculptra ads have no leads yet. Meta and the CRM both counted 6, so tracking looks normal.",
+    "next": "We recommend keeping the leading Sculptra video running and giving the holiday image one more full week before judging it, since a week with 6 leads is too small to read."
   },
   "labels": {
     "cpl": "Cost per CRM lead",
@@ -122,6 +113,34 @@
     "pixel_leads": "Leads (Meta)"
   },
   "metrics": {
+    "appointments_booked": 0,
+    "appointments_showed": 0,
+    "cost_per_booking": null,
+    "cost_per_message": null,
+    "cpl": 25.83,
+    "crm_leads": 6,
+    "crm_leads_raw": 6,
+    "ctr": 0.017776,
+    "google_conversions": 0,
+    "google_spend": 0,
+    "impressions": 2419,
+    "landing_page_views": 0,
+    "link_clicks": 43,
+    "messages": 0,
+    "meta_cpl": null,
+    "meta_crm_leads": null,
+    "meta_spend": 155.0,
+    "odoo_leads": 0,
+    "odoo_order_value": 0,
+    "odoo_orders": 0,
+    "odoo_won": 0,
+    "pixel_leads": 6,
+    "reach": 1220,
+    "spend": 155.0,
+    "tiktok_leads": 0,
+    "tiktok_spend": 0
+  },
+  "prior_metrics": {
     "appointments_booked": 0,
     "appointments_showed": 0,
     "cost_per_booking": null,
@@ -149,34 +168,6 @@
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
-  "prior_metrics": {
-    "appointments_booked": 0,
-    "appointments_showed": 0,
-    "cost_per_booking": null,
-    "cost_per_message": null,
-    "cpl": 56.84,
-    "crm_leads": 3,
-    "crm_leads_raw": 3,
-    "ctr": 0.010861,
-    "google_conversions": 0,
-    "google_spend": 0,
-    "impressions": 2670,
-    "landing_page_views": 0,
-    "link_clicks": 29,
-    "messages": 0,
-    "meta_cpl": null,
-    "meta_crm_leads": null,
-    "meta_spend": 170.52,
-    "odoo_leads": 0,
-    "odoo_order_value": 0,
-    "odoo_orders": 0,
-    "odoo_won": 0,
-    "pixel_leads": 3,
-    "reach": 1645,
-    "spend": 170.52,
-    "tiktok_leads": 0,
-    "tiktok_spend": 0
-  },
   "rolling": [],
   "segment_label": "segment",
   "segments": [],
@@ -184,62 +175,62 @@
     {
       "ad_name": "VID 1- Sculptra sculptra_1- Book Now",
       "campaign_name": "KS/MM- COLD- DCT- Sculptra-$150 OFF- Lead- CBO",
-      "cost_per_result": 17.24,
+      "cost_per_result": 18.29,
       "crm_leads": null,
-      "hook": "Video. Opens 'Sculptra has arrived at La Bella MD! Book now and enjoy $150 off', says it is not filler, holiday offer ends December 31.",
-      "link_clicks": 32,
-      "messages": 2,
-      "pixel_leads": 3,
-      "preview_url": "https://fb.me/qyLchGSlyo4IUAb",
-      "spend": 86.2
+      "hook": "Video. Headline 'Sculptra Is Not a Filler', opens with $150 off, explains it rebuilds your own collagen over weeks.",
+      "link_clicks": 34,
+      "messages": 0,
+      "pixel_leads": 6,
+      "preview_url": "https://fb.me/2j5Ksxrnjahl4Dh",
+      "spend": 109.75
     },
     {
-      "ad_name": "DCT 1- IMG- Sculptra- Book Now",
-      "campaign_name": "KS/MM- COLD- DCT- Sculptra-$150 OFF- Lead- CBO",
-      "cost_per_result": 43.72,
-      "crm_leads": null,
-      "hook": "Image. Same Sculptra $150 off copy, headline 'Sculptra Is Not a Filler', second text says results build gradually over months.",
-      "link_clicks": 6,
-      "messages": 1,
-      "pixel_leads": 0,
-      "preview_url": "https://fb.me/qxxIJhRDZn6enM9",
-      "spend": 43.72
-    },
-    {
-      "ad_name": "DCT 2- IMG- Sculptra- Book Now",
+      "ad_name": "DCT5- IMG- Sculptra- Xmas ads-Book Now",
       "campaign_name": "KS/MM- COLD- DCT- Sculptra-$150 OFF- Lead- CBO",
       "cost_per_result": null,
       "crm_leads": null,
-      "hook": "Image. Same Sculptra $150 off copy and 'Sculptra Is Not a Filler' headline, holiday offer ends December 31.",
-      "link_clicks": 1,
+      "hook": "Image. Holiday special, $150 off Sculptra, opens 'Give yourself the gift of beauty that lasts beyond the holidays'.",
+      "link_clicks": 6,
       "messages": 0,
       "pixel_leads": 0,
-      "preview_url": "https://fb.me/29kh09SwyDeppjH",
-      "spend": 14.79
+      "preview_url": "https://fb.me/2o0zPflbFJhAovQ",
+      "spend": 16.54
     },
     {
       "ad_name": "VID 2- Sculptra Sculptra_Video_2- Book Now",
       "campaign_name": "KS/MM- COLD- DCT- Sculptra-$150 OFF- Lead- CBO",
       "cost_per_result": null,
       "crm_leads": null,
-      "hook": "New video. Same Sculptra $150 off copy and 'Sculptra Is Not a Filler' headline, holiday offer ends December 31.",
+      "hook": "Video. Same 'Sculptra is not a filler' copy and $150 off as the leading video, with a different clip.",
       "link_clicks": 1,
       "messages": 0,
       "pixel_leads": 0,
-      "preview_url": "https://fb.me/2t9w8rdwQ0mpWDb",
-      "spend": 11.15
+      "preview_url": "https://fb.me/29ybb0EgPX4tYKH",
+      "spend": 14.51
+    },
+    {
+      "ad_name": "DCT 2- IMG- Sculptra- Book Now",
+      "campaign_name": "KS/MM- COLD- DCT- Sculptra-$150 OFF- Lead- CBO",
+      "cost_per_result": null,
+      "crm_leads": null,
+      "hook": "Image. 'Sculptra is not a filler', $150 off, results build over months and can last up to two years.",
+      "link_clicks": 2,
+      "messages": 0,
+      "pixel_leads": 0,
+      "preview_url": "https://fb.me/1YaoexfkcvdNyXE",
+      "spend": 11.02
     },
     {
       "ad_name": "VID 3- Sculptra Sculptra_Video_3- Book Now",
       "campaign_name": "KS/MM- COLD- DCT- Sculptra-$150 OFF- Lead- CBO",
       "cost_per_result": null,
       "crm_leads": null,
-      "hook": "New video. Same Sculptra $150 off copy and 'Sculptra Is Not a Filler' headline, holiday offer ends December 31.",
+      "hook": "Video. Same 'Sculptra is not a filler' copy and $150 off as the leading video, with a different clip.",
       "link_clicks": 0,
       "messages": 0,
       "pixel_leads": 0,
-      "preview_url": "https://fb.me/1XmSMYPjWxrbSaD",
-      "spend": 1.96
+      "preview_url": "https://fb.me/2qqCkpe1QnuRNUT",
+      "spend": 3.18
     }
   ],
   "unavailable": [
@@ -260,7 +251,7 @@
         "ok": true
       },
       {
-        "detail": "meta 157.82, google 0.00, tiktok 0.00, total 157.82",
+        "detail": "meta 155.00, google 0.00, tiktok 0.00, total 155.00",
         "name": "spend",
         "ok": true
       },
@@ -270,12 +261,12 @@
         "ok": true
       },
       {
-        "detail": "raw 3, counted 3",
+        "detail": "raw 6, counted 6",
         "name": "crm_leads",
         "ok": true
       },
       {
-        "detail": "expected 52.61, got 52.61",
+        "detail": "expected 25.83, got 25.83",
         "name": "cpl",
         "ok": true
       },
@@ -305,7 +296,7 @@
         "ok": true
       },
       {
-        "detail": "raw rows by date: 2026-12-03=1, 2026-12-05=2, 2026-12-07=1, 2026-12-08=1; report has no daily audit rows",
+        "detail": "raw rows by date: 2026-12-10=2, 2026-12-12=1, 2026-12-13=2, 2026-12-14=1, 2026-12-15=1; report has no daily audit rows",
         "name": "raw_rows_covered",
         "ok": true
       },
@@ -320,7 +311,7 @@
         "ok": true
       },
       {
-        "detail": "meta pixel leads 3.00, CRM leads 3",
+        "detail": "meta pixel leads 6.00, CRM leads 6",
         "name": "tracking_drift",
         "ok": true
       }
@@ -328,8 +319,8 @@
     "status": "pass"
   },
   "window": {
-    "end": "2026-12-09",
-    "label": "Dec 3 to Dec 9",
-    "start": "2026-12-03"
+    "end": "2026-12-16",
+    "label": "Dec 10 to Dec 16",
+    "start": "2026-12-10"
   }
 }
